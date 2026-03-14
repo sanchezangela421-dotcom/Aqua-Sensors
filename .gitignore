@@ -1,0 +1,9 @@
+App_Aqua_Sensors_modified/node_modules/
+App_Aqua_Sensors_modified/dist/
+App_Aqua_Sensors_modified/.env
+App_Aqua_Sensors_modified/*.log
+
+node_modules/
+dist/
+.env
+*.log
